@@ -1,8 +1,8 @@
-**Core problem**: Is there a valid bijection from the elements in this function and the elements in the second function?
+# **Core problem**: Is there a valid bijection from the elements in this function and the elements in the second function?
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Bijection.svg/200px-Bijection.svg.png)
 
-1.Dasha and friends(http://codeforces.com/problemset/problem/761/B)
+## 1.Dasha and friends(http://codeforces.com/problemset/problem/761/B)
 ***
 
 Another mathematical practice that is also used in this problem is "labeling". "Labeling" has two purposes:
@@ -35,5 +35,5 @@ The method i used was to use a vector to store the distance for elements in B:
 
 Then I would use a for loop to check whether disA[i] == disB[i] for all i in [1,n].
 
-2.Santa Claus and Keyboard Check (http://codeforces.com/problemset/problem/752/B)
+## 2.Santa Claus and Keyboard Check (http://codeforces.com/problemset/problem/752/B)
 ***
