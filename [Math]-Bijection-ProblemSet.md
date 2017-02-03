@@ -12,8 +12,11 @@ _Thoughts:_ in this case, some may say this isn't labeling, cause it's just so n
 
 So say we (arbitrarily) choose to label barriers in the two paths A and B as 1,2,3... in the test case's given order
 i.e. for the given test case:
+
 3 8
+
 2 4 6 --> path A (=== function A)
+
 1 5 7 --> path B (=== function B)
 
 [[https://github.com/noodlze/Olympiad/blob/master/WikiPageImages/BijectionProblemset_1.PNG]]
