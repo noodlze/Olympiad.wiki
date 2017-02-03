@@ -26,7 +26,9 @@ say 1 in path A corresponds to 2 in B, we don't need to check for this first ele
 Visually, you can think of it as if you are rotating one circular path to fit the other path!
 
 In terms of time complexity, there are n possible elements in function B that could correspond to the element 1 in function A.For each possible mapping, we need to check n mappings. With the problem range (1 ≤ n ≤ 50, n ≤ L ≤ 100), at most 50*50=2500 checks. Observe how the the size of L doesn't affect the running time.
+
 Implementation issues: One of the implementation issues i encountered was finding an easy way to check whether the n pairs matched.The circular property complicated things. Initially i wanted to use a pointers approach, where I would have two pointers ptr1 and ptr2, one pointing to the current location in path A, one for path B. On each iteration(n in total), I would check whether: distance between current barrier pointed to by ptr1 and the prev barrier pointed to by ptr1 == distance between current barrier pointed to by ptr2 and the prev barrier pointed to by ptr2. but i got a bit confused about pointer management under the timed conditions cause of the circular property.(pointers use is more prone to errors)
+
 The method i used was to use a vector to store the distance for elements in B:
 
 [[https://github.com/noodlze/Olympiad/blob/master/WikiPageImages/BijectionProblemSet_3.png]]
